@@ -7,7 +7,7 @@ This is a temporary script file.
 import numpy as np
 import matplotlib.pyplot as plt
 
-#exercise 1.1 
+#exercise 1.1 CHANGE
 #1
 age = (21)
 name = ("Jonathan")
@@ -19,7 +19,7 @@ Book = {'Hoofdpersoon':'Theije',
 print(Book['doel'])
 type(Book)
 
-#exercise 1.2
+#exercise 1.2 Change
 #1
 def fahrenheit_to_celsius(F_temp):
     C_temp = ((F_temp-32)/1.8)
